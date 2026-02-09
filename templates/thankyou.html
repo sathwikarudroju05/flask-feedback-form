@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+    <div class="thankyou-box">
+    <h2>Thank You for Your Feedback!</h2>
+
+    <p><b>Name:</b> {{ name }}</p>
+    <p><b>Email:</b> {{ email }}</p>
+    <p><b>Message:</b> {{ message }}</p>
+
+    <a href="/">Go Back</a>
+    </div>
+    <footer>
+    © 2026 Feedback App | Built with Flask
+</footer>
+
+</body>
+</html>
